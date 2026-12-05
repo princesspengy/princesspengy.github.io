@@ -51,6 +51,11 @@ const hubLinks = [
 
 const posts = [
 	{
+		"title": `haunted trees hanging maze forever: a critique of OMORI`,
+		"filename": `2026-12-05-OMORI_Essay`,
+		"tags": [`essay`, `critique`],
+	},
+	{
 		"title": `Strange Gaming Diaries: catgirl bloodhunt, by quiet4miu`,
 		"filename": `2026-10-18-StrangeGaming_CatgirlBloodhunt`,
 		"tags": [`sgd`],
